@@ -1,0 +1,138 @@
+# Publications, newest first. Grouped by `year` on the Publications page.
+#
+#   authors:   list of names; mark yourself with "me:" and equal contribution with "*"
+#   venue:     short tag shown as a badge (e.g. EMNLP)
+#   venue_full: full venue name shown under the authors
+#   award:     optional, shown as a second badge (e.g. Best Paper Award)
+#   selected:  true -> also listed on the homepage
+#   links:     buttons shown under the entry (label + url)
+
+- id: hu2025proactive
+  title: Proactive Hearing Assistants that Isolate Egocentric Conversations
+  authors:
+    - me: Guilin Hu*
+    - Malek Itani*
+    - Tuochao Chen
+    - Shyamnath Gollakota
+  equal_contribution: true
+  venue: EMNLP
+  venue_full: Conference on Empirical Methods in Natural Language Processing (EMNLP), Main Conference
+  year: 2025
+  selected: true
+  links:
+    - label: Paper
+      url: https://aclanthology.org/2025.emnlp-main.1289/
+    - label: arXiv
+      url: https://arxiv.org/abs/2511.11473
+    - label: Project
+      url: https://proactivehearing.cs.washington.edu/
+  abstract: >-
+    We introduce proactive hearing assistants that automatically identify and separate the wearer's
+    conversation partners, without requiring explicit prompts. Our system operates on egocentric
+    binaural audio and uses the wearer's self-speech as an anchor, leveraging turn-taking behavior and
+    dialogue dynamics to infer conversational partners and suppress others. To enable real-time,
+    on-device operation, we propose a dual-model architecture: a lightweight streaming model runs every
+    12.5 ms for low-latency extraction of the conversation partners, while a slower model runs less
+    frequently to capture longer-range conversational dynamics. Results on real-world 2- and 3-speaker
+    conversation test sets, collected with binaural egocentric hardware from 11 participants totaling
+    6.8 hours, show generalization in identifying and isolating conversational partners in
+    multi-conversation settings. Our work marks a step toward hearing assistants that adapt proactively
+    to conversational dynamics and engagement.
+
+- id: yu2024ringapose
+  title: "Ring-a-Pose: A Ring for Continuous Hand Pose Tracking"
+  authors:
+    - Tianhong Yu
+    - me: Guilin Hu
+    - Ruidong Zhang
+    - Hyunchul Lim
+    - Saif Mahmud
+    - Chi-Jung Lee
+    - Ke Li
+    - Devansh Agarwal
+    - Shuyang Nie
+    - Jinseok Oh
+    - Francois Guimbretiere
+    - Cheng Zhang
+  venue: IMWUT
+  venue_full: Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT / UbiComp)
+  year: 2024
+  selected: true
+  links:
+    - label: Paper
+      url: https://doi.org/10.1145/3699741
+    - label: arXiv
+      url: https://arxiv.org/abs/2404.12980
+  abstract: >-
+    We present Ring-a-Pose, a single untethered ring that tracks continuous 3D hand poses. Located in
+    the center of the hand, the ring emits an inaudible acoustic signal that each hand pose reflects
+    differently. Ring-a-Pose imposes minimal obtrusions on the hand, unlike multi-ring or glove systems.
+    It is not affected by the choice of clothing that may cover wrist-worn systems. In a series of three
+    user studies with a total of 30 participants, we evaluate Ring-a-Pose's performance on pose tracking
+    and micro-finger gesture recognition. Without collecting any training data from a user, Ring-a-Pose
+    tracks continuous hand poses with a joint error of 14.1mm. The joint error decreases to 10.3mm for
+    fine-tuned user-dependent models. Ring-a-Pose recognizes 7-class micro-gestures with a 90.60% and
+    99.27% accuracy for user-independent and user-dependent models, respectively. Furthermore, the ring
+    exhibits promising performance when worn on any finger. Ring-a-Pose enables the future of smart rings
+    to track and recognize hand poses using relatively low-power acoustic sensing.
+
+- id: lim2023cauth
+  title: "C-Auth: Exploring the Feasibility of Using Egocentric View of Face Contour for User Authentication on Glasses"
+  authors:
+    - Hyunchul Lim
+    - me: Guilin Hu
+    - Richard Jin
+    - Hao Chen
+    - Ryan Mao
+    - Ruidong Zhang
+    - Cheng Zhang
+  venue: ISWC
+  venue_full: ACM International Symposium on Wearable Computers (ISWC)
+  year: 2023
+  selected: true
+  links:
+    - label: Paper
+      url: https://doi.org/10.1145/3594738.3611355
+  abstract: >-
+    In this paper, we present C-Auth, a novel authentication method for smart glasses that explores the
+    feasibility of authenticating users using spatial facial information. Our system uses a down-facing
+    camera in the middle of the glasses to capture facial contour lines from the nose and cheeks. The
+    images captured by the camera are then processed and learned by a customized algorithm for
+    authentication. To evaluate the system, we conducted a user study with 20 participants in three
+    sessions on different days. Our system correctly identified the 20 users with a true positive rate of
+    98.0% (SD: 2.96%) and a false positive rate of 4.97% (2.88%) across all three days. We conclude by
+    discussing current limitations and challenges as well as the potential future applications for C-Auth.
+
+- id: mahmud2023posesonic
+  title: "PoseSonic: 3D Upper Body Pose Estimation Through Egocentric Acoustic Sensing on Smartglasses"
+  authors:
+    - Saif Mahmud
+    - Ke Li
+    - me: Guilin Hu
+    - Hao Chen
+    - Richard Jin
+    - Ruidong Zhang
+    - Francois Guimbretiere
+    - Cheng Zhang
+  venue: IMWUT
+  venue_full: Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT / UbiComp)
+  year: 2023
+  selected: true
+  links:
+    - label: Paper
+      url: https://doi.org/10.1145/3610895
+    - label: Video
+      url: https://www.youtube.com/watch?v=Q8KV1XfeBCE
+  abstract: >-
+    In this paper, we introduce PoseSonic, an intelligent acoustic sensing solution for smartglasses that
+    estimates upper body poses. Our system only requires two pairs of microphones and speakers on the
+    hinges of the eyeglasses to emit FMCW-encoded inaudible acoustic signals and receive reflected signals
+    for body pose estimation. Using a customized deep learning model, PoseSonic estimates the 3D positions
+    of 9 body joints including the shoulders, elbows, wrists, hips, and nose. We adopt a cross-modal
+    supervision strategy to train our model using synchronized RGB video frames as ground truth. We
+    conducted in-lab and semi-in-the-wild user studies with 22 participants to evaluate PoseSonic, and our
+    user-independent model achieved a mean per joint position error of 6.17 cm in the lab setting and
+    14.12 cm in semi-in-the-wild setting when predicting the 9 body joint positions in 3D. Our further
+    studies show that the performance was not significantly impacted by different surroundings or when
+    the devices were remounted or by real-world environmental noise. Finally, we discuss the
+    opportunities, challenges, and limitations of deploying PoseSonic in real-world applications.

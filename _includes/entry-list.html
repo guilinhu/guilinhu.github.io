@@ -1,0 +1,19 @@
+<ul class="entry-list">
+  {%- for e in include.entries %}
+  <li class="entry-item">
+    <div class="entry-date">{{ e.date }}</div>
+    <div class="entry-body">
+      <div class="entry-title">{{ e.title }}</div>
+      {%- if e.org or e.location %}
+      <div class="entry-org">
+        {%- if e.org_url %}<a href="{{ e.org_url }}">{{ e.org }}</a>{% else %}{{ e.org }}{% endif -%}
+        {%- if e.location %}<span class="entry-sep">&middot;</span><span class="entry-location">{{ e.location }}</span>{% endif -%}
+      </div>
+      {%- endif %}
+      {%- if e.note %}
+      <div class="entry-note">{{ e.note | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+      {%- endif %}
+    </div>
+  </li>
+  {%- endfor %}
+</ul>

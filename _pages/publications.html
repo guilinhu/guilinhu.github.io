@@ -1,0 +1,20 @@
+---
+title: publications
+description: Papers and preprints, newest first.
+permalink: /publications/
+redirect_from:
+  - /publications/2009-10-01-paper-title-number-1/
+  - /publications/2010-10-01-paper-title-number-2/
+---
+
+<p class="page-aside">Also listed on <a href="{{ site.author.googlescholar }}">Google Scholar</a>. <sup>*</sup> denotes equal contribution.</p>
+
+<div class="publications">
+  {%- assign groups = site.data.publications | group_by: 'year' %}
+  {%- for group in groups %}
+  <h2 class="bibliography">{{ group.name }}</h2>
+  <ol class="bibliography">
+    {%- for pub in group.items %}{% include publication.html pub=pub max_authors=6 %}{% endfor %}
+  </ol>
+  {%- endfor %}
+</div>

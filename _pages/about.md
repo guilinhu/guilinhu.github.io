@@ -1,31 +1,16 @@
 ---
+layout: about
 permalink: /
-title: "About Me"
-excerpt: "About me"
-author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
+Hi! I'm Guilin, a Ph.D. student in [Computer Science & Engineering](https://www.cs.washington.edu/) at the [University of Washington](https://www.washington.edu/), advised by [Prof. Shwetak Patel](https://www.cs.washington.edu/people/faculty/shwetak-patel/) in the [Ubicomp Lab](https://ubicomplab.cs.washington.edu/). My research is on <span class="hl">machine learning for audio and speech</span>: building models that run robustly, efficiently, and in real time in complex acoustic environments. I work on **speech enhancement and separation**, **conversational audio**, and **streaming, low-latency speech modeling**, and on connecting these capabilities with large language models so that machines can perceive, reason over, and respond to sound the way people do.
 
-I am Guilin Hu, a PhD student in CSE at the University of Washington advised by [Prof. Shwetak Patel](https://www.cs.washington.edu/people/faculty/shwetak-patel/) at the [Ubicomp Lab](https://ubicomplab.cs.washington.edu/). Previously, I obtained my B.A in Computer Science from Cornell University, where I worked with [Prof. Cheng Zhang](http://www.czhang.org/) at [SciFi Lab](https://www.scifilab.org/).
+Currently, I'm also a Research Scientist Intern at [Meta Reality Labs](https://about.meta.com/realitylabs/), working on multimodal LLMs for audio-visual understanding in real-world conversations.
 
-I’m passionate about audio and speech technologies, building models that help computers truly understand sound and interact with humans naturally. Currently, I am interested in human auditory perception and manipulation, developing real-time, streaming audio models that extend our hearing capability and enable intelligent control of our acoustic environments.
+Before UW, I received my B.A. in Computer Science from [Cornell University](https://www.cornell.edu/), where I worked on acoustic sensing for wearables with [Prof. Cheng Zhang](https://www.czhang.org/) and [Prof. François Guimbretière](https://www.cs.cornell.edu/~francois/) at the [SciFi Lab](https://www.scifilab.org/).
 
-<span style="color:red"> I'm open for internship opportunities for Summer 2026. </span>
-
-News
-======
-- **[Aug 2025]** [Proactive Hearing Assistant](https://proactivehearing.cs.washington.edu/) accepted to EMNLP 2025 Main Conference
-- **[Sep 2024]** "Ring-a-Pose" accepted to [Ubicomp/IMWUT 2024](https://www.ubicomp.org/ubicomp-iswc-2024/)
-- **[Sep 2024]** Starting my PhD in Computer Science & Engineering at the University of Washington
-- **[Jul 2023]** "PoseSonic" accepted to [Ubicomp/IMWUT 2023](https://www.ubicomp.org/ubicomp-iswc-2023/)
-- **[Jul 2023]** "C-Auth" accepted to [ISWC 2023](https://www.ubicomp.org/ubicomp-iswc-2023/)
-- **[Jun 2023]** Received funding from Cornell University [Summer Experience Grant](https://as.cornell.edu/careers/summer-experience-grant-funding) to support my research
-- **[May 2022]** Received funding from Cornell University [Summer Experience Grant](https://as.cornell.edu/careers/summer-experience-grant-funding) to support my research
-
-Travels
-======
-- **[Nov 2025]** I will be traveling to Suzhou, China for EMNLP 2025
-- **[Oct 2023]** I will be traveling to Cancun, Mexico for [Ubicomp/ISWC 2023](https://www.ubicomp.org/ubicomp-iswc-2023/)
+I'm looking for **research internships for Summer 2027** in audio & speech ML and multimodal LLMs. If you think I'd be a good fit, please reach out by [email](mailto:guilinhu@cs.washington.edu).
+{: .callout}

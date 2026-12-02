@@ -1,0 +1,72 @@
+---
+layout: default
+---
+{%- assign author = site.author -%}
+<div class="about-page">
+  <header class="hero">
+    <div class="hero-body">
+      <h1 class="hero-name">{{ author.name }}</h1>
+      <p class="hero-role">{{ author.role }}</p>
+      <nav class="hero-links" aria-label="Profile links">
+        {%- if author.cv %}
+        <a class="hero-link hero-link--primary" href="{{ author.cv | relative_url }}"><i class="fas fa-file-lines" aria-hidden="true"></i>CV</a>
+        {%- endif %}
+        {%- if author.email %}
+        <a class="hero-link" href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a>
+        {%- endif %}
+        {%- if author.googlescholar %}
+        <a class="hero-link" href="{{ author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar</a>
+        {%- endif %}
+        {%- if author.github %}
+        <a class="hero-link" href="https://github.com/{{ author.github }}"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+        {%- endif %}
+        {%- if author.linkedin %}
+        <a class="hero-link" href="https://www.linkedin.com/in/{{ author.linkedin }}"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>
+        {%- endif %}
+        {%- if author.orcid %}
+        <a class="hero-link" href="{{ author.orcid }}"><i class="ai ai-orcid" aria-hidden="true"></i>ORCID</a>
+        {%- endif %}
+      </nav>
+    </div>
+    <figure class="hero-photo">
+      <img src="{{ author.avatar | relative_url }}" alt="Photo of {{ author.name }}" width="640" height="640">
+    </figure>
+  </header>
+
+  <div class="hero-bio">
+    {{ content }}
+  </div>
+
+  <h2 class="section-heading" id="news">news</h2>
+  {%- assign news = site.data.news | sort: 'date' | reverse %}
+  <ul class="news-list news-scroll" tabindex="0" aria-label="News">
+    {%- for item in news %}
+    <li class="news-item">
+      <time class="news-date" datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: '%b %Y' }}</time>
+      <div class="news-body">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+    </li>
+    {%- endfor %}
+  </ul>
+
+  <h2 class="section-heading" id="publications"><a href="{{ '/publications/' | relative_url }}">selected publications</a></h2>
+  <div class="publications">
+    <ol class="bibliography">
+      {%- for pub in site.data.publications %}
+        {%- if pub.selected %}{% include publication.html pub=pub max_authors=6 %}{% endif %}
+      {%- endfor %}
+    </ol>
+    <p class="pub-footnote"><sup>*</sup> Equal contribution</p>
+  </div>
+
+  <h2 class="section-heading" id="experience">experience</h2>
+  {% include entry-list.html entries=site.data.cv.experience %}
+
+  <h2 class="section-heading" id="education">education</h2>
+  {% include entry-list.html entries=site.data.cv.education %}
+
+  <h2 class="section-heading" id="honors">honors &amp; awards</h2>
+  {% include entry-list.html entries=site.data.cv.honors %}
+
+  <h2 class="section-heading" id="service">service &amp; mentoring</h2>
+  {% include entry-list.html entries=site.data.cv.service %}
+</div>

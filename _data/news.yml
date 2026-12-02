@@ -1,0 +1,36 @@
+# News items, shown newest first (sorted by date automatically).
+# `date` is YYYY-MM-DD; only the month and year are displayed.
+# `text` supports Markdown links: [label](url)
+
+- date: 2026-06-01
+  text: Started a research scientist internship at [Meta Reality Labs](https://about.meta.com/realitylabs/), working on multimodal LLMs for audio-visual understanding.
+
+- date: 2025-11-01
+  text: Traveled to Suzhou, China for [EMNLP 2025](https://2025.emnlp.org/).
+
+- date: 2025-08-01
+  text: "[Proactive Hearing Assistants](https://proactivehearing.cs.washington.edu/) was accepted to the EMNLP 2025 Main Conference!"
+
+- date: 2024-09-15
+  text: "[Ring-a-Pose](https://doi.org/10.1145/3699741) was accepted to IMWUT / UbiComp 2024."
+
+- date: 2024-09-01
+  text: Started my Ph.D. in Computer Science & Engineering at the [University of Washington](https://www.cs.washington.edu/).
+
+- date: 2023-12-01
+  text: Received an Honorable Mention for the [CRA Outstanding Undergraduate Researcher Award](https://cra.org/about/awards/outstanding-undergraduate-researcher-award/).
+
+- date: 2023-10-01
+  text: Traveled to Cancún, Mexico for [UbiComp / ISWC 2023](https://www.ubicomp.org/ubicomp-iswc-2023/).
+
+- date: 2023-07-15
+  text: "[PoseSonic](https://doi.org/10.1145/3610895) was accepted to IMWUT / UbiComp 2023."
+
+- date: 2023-07-01
+  text: "[C-Auth](https://doi.org/10.1145/3594738.3611355) was accepted to ISWC 2023."
+
+- date: 2023-06-01
+  text: Received a Cornell [Summer Experience Grant](https://as.cornell.edu/careers/summer-experience-grant-funding) for summer research, for the second year in a row.
+
+- date: 2022-05-01
+  text: Received a Cornell [Summer Experience Grant](https://as.cornell.edu/careers/summer-experience-grant-funding) to support my summer research.

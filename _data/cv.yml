@@ -1,0 +1,57 @@
+# Entry lists on the homepage. Each section renders as: date | title / org · location / note.
+# `note` supports Markdown links.
+
+experience:
+  - date: 2026 – present
+    title: Research Scientist Intern
+    org: Meta Reality Labs
+    org_url: https://about.meta.com/realitylabs/
+    location: Redmond, WA
+    note: Multimodal LLMs for audio-visual understanding in real-world conversational settings. Mentored by Yijun Qian, Ishwarya Ananthabhotla, and Ryan Wang.
+
+  - date: 2024 – present
+    title: Graduate Student Researcher
+    org: Ubicomp Lab, University of Washington
+    org_url: https://ubicomplab.cs.washington.edu/
+    location: Seattle, WA
+    note: Real-time, streaming audio and speech models for source separation, auditory perception, and acoustic scene manipulation. Advised by [Prof. Shwetak Patel](https://www.cs.washington.edu/people/faculty/shwetak-patel/).
+
+  - date: 2022 – 2024
+    title: Undergraduate Student Researcher
+    org: SciFi Lab, Cornell University
+    org_url: https://www.scifilab.org/
+    location: Ithaca, NY
+    note: Active acoustic sensing for body and hand pose tracking, identification, and eye-blink detection on wearables. Advised by [Prof. Cheng Zhang](https://www.czhang.org/) and [Prof. François Guimbretière](https://www.cs.cornell.edu/~francois/).
+
+education:
+  - date: 2024 – present
+    title: Ph.D. in Computer Science & Engineering
+    org: University of Washington
+    org_url: https://www.cs.washington.edu/
+    location: Seattle, WA
+    note: Advised by [Prof. Shwetak Patel](https://www.cs.washington.edu/people/faculty/shwetak-patel/).
+
+  - date: 2020 – 2024
+    title: B.A. in Computer Science
+    org: Cornell University
+    org_url: https://www.cornell.edu/
+    location: Ithaca, NY
+
+honors:
+  - date: Dec 2023
+    title: CRA Outstanding Undergraduate Researcher Award, Honorable Mention
+    org: Computing Research Association
+    org_url: https://cra.org/about/awards/outstanding-undergraduate-researcher-award/
+
+  - date: 2022, 2023
+    title: Summer Experience Grant
+    org: Cornell University, College of Arts & Sciences
+
+service:
+  - date: 2025
+    title: Reviewer, IMWUT
+    org: Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies
+
+  - date: 2025 – present
+    title: Research Mentor
+    org: Aseem Gauri, ECE undergraduate, University of Washington

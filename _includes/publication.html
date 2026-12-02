@@ -1,0 +1,51 @@
+{%- comment -%}
+  One publication entry. Params: pub (from _data/publications.yml), max_authors (optional).
+  Authors beyond max_authors collapse into a clickable "N more authors" (your own name is never hidden).
+{%- endcomment -%}
+{%- assign pub = include.pub -%}
+{%- assign n = pub.authors.size -%}
+{%- assign cut = include.max_authors | default: n -%}
+{%- if cut > n %}{% assign cut = n %}{% endif -%}
+{%- for a in pub.authors -%}
+  {%- if a.me and forloop.index > cut %}{% assign cut = forloop.index %}{% endif -%}
+{%- endfor -%}
+{%- assign hidden = n | minus: cut -%}
+{%- if hidden < 2 %}{% assign cut = n %}{% assign hidden = 0 %}{% endif -%}
+<li id="{{ pub.id }}">
+  <div class="pub-tags">
+    <span class="pub-tag pub-tag--venue">{{ pub.venue }}</span>
+    {%- if pub.award %}<span class="pub-tag pub-tag--award">{{ pub.award }}</span>{% endif %}
+  </div>
+  <div class="title">{{ pub.title }}</div>
+  <div class="author">
+    {%- for a in pub.authors limit: cut -%}
+      {%- if a.me %}<em>{{ a.me }}</em>{% else %}{{ a }}{% endif -%}
+      {%- unless forloop.last -%}
+        {%- if hidden == 0 and forloop.rindex == 2 -%}
+          {%- if n == 2 %} and {% else %}, and {% endif -%}
+        {%- else -%}, {% endif -%}
+      {%- endunless -%}
+    {%- endfor -%}
+    {%- if hidden > 0 -%}
+      {%- capture rest -%}
+        {%- for a in pub.authors offset: cut -%}
+          {%- if forloop.last %}, and {% else %}, {% endif -%}
+          {%- if a.me %}{{ a.me }}{% else %}{{ a }}{% endif -%}
+        {%- endfor -%}
+      {%- endcapture -%}
+      <span class="more-authors-wrap">, and <button type="button" class="more-authors" data-authors="{{ rest | escape }}" title="Show all authors">{{ hidden }} more author{% if hidden > 1 %}s{% endif %}</button></span>
+    {%- endif -%}
+  </div>
+  <div class="periodical">In <em>{{ pub.venue_full }}</em>, {{ pub.year }}</div>
+  <div class="links">
+    {%- if pub.abstract %}
+    <button type="button" class="btn abstract-toggle" aria-expanded="false" aria-controls="{{ pub.id }}-abstract">Abstract</button>
+    {%- endif %}
+    {%- for l in pub.links %}
+    <a class="btn" href="{{ l.url }}">{{ l.label }}</a>
+    {%- endfor %}
+  </div>
+  {%- if pub.abstract %}
+  <div class="abstract" id="{{ pub.id }}-abstract" hidden><p>{{ pub.abstract }}</p></div>
+  {%- endif %}
+</li>

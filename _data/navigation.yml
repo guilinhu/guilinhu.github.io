@@ -1,25 +1,9 @@
-# main links links
-main:
-  - title: "Publications"
-    url: /publications/
- 
-  # - title: "Talks"
-  #   url: /talks/    
-
-  # - title: "Teaching"
-  #   url: /teaching/    
-
-  # - title: "Blog Posts"
-  #   url: /year-archive/
-    
-  - title: "CV"
-    url: /files/Guilin_Hu_CV_01_03_lm.pdf
-
-  - title: "Gallery"
-    url: /portfolio/
-
-  # - title: "Gallery"
-  #   url: /photography/
-    
-  # - title: "Guide"
-  #   url: /markdown/
+# Top navigation bar, left to right.
+- title: about
+  url: /
+- title: publications
+  url: /publications/
+- title: cv
+  url: /files/Guilin_Hu_CV.pdf
+- title: gallery
+  url: /gallery/

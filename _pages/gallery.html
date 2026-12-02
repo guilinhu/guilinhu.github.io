@@ -1,0 +1,18 @@
+---
+title: gallery
+description: A few photos I've taken.
+permalink: /gallery/
+redirect_from:
+  - /portfolio/
+---
+
+<div class="gallery">
+  {%- for file in site.data.gallery %}
+  {%- assign src = file | prepend: '/images/gallery/' | relative_url %}
+  <a class="gallery-item" href="{{ src }}"><img src="{{ src }}" alt="Photo by {{ site.author.name }} ({{ forloop.index }} of {{ forloop.length }})" loading="lazy"></a>
+  {%- endfor %}
+</div>
+
+<dialog class="lightbox" aria-label="Photo viewer">
+  <img src="" alt="">
+</dialog>
